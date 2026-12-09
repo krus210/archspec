@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.13.1] - 2026-12-09
+
+### Changed
+- README and `docs/SERVICE_MAP_SPEC.md` list `DET-001..016`; README: the Benchmarks section says the
+  suites cover the deterministic tooling only; badges link to the Actions pages, and a
+  CI badge is added.
+- CONTRIBUTING: the pre-release check also runs the Go linter tests.
+- CI runs the Go linter tests; both workflows take the Go version from
+  `linters/go/go.mod` instead of a pinned `1.23`.
+
 ## [0.13.0] - 2026-09-23
 
 ### Fixed

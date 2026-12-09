@@ -55,6 +55,7 @@ either breaks `pytest` or makes `/plugin update` no-op silently.
    ```bash
    .venv/bin/ruff check .
    .venv/bin/python -m pytest -q
+   (cd linters/go && go test ./...)
    ```
 
 4. **Open a PR**, merge with squash, then **tag and release**:

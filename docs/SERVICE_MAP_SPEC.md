@@ -3,7 +3,7 @@
 `SERVICE_MAP.yaml` is the single source of truth for a microservice's
 architecture contract. It is read by every archspec workflow:
 `/archspec:sync` (diagram + `ARCHITECTURE.md` generation), the pre-commit
-hook (`DET-001..015`), `/archspec:validate` (`AI-001..010`), and
+hook (`DET-001..016`), `/archspec:validate` (`AI-001..010`), and
 `/archspec:investigate` (read-side feature workflow).
 
 This document is the user-facing reference. The authoritative schema lives
