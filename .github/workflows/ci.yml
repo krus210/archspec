@@ -16,3 +16,9 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: ruff check .
       - run: pytest -v
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: linters/go/go.mod
+          cache-dependency-path: linters/go/go.sum
+      - run: go test ./...
+        working-directory: linters/go

@@ -3,7 +3,8 @@
 > Spec-driven architecture validation for microservices.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Benchmarks](https://github.com/krus210/archspec/actions/workflows/benchmarks.yml/badge.svg)](.github/workflows/benchmarks.yml)
+[![CI](https://github.com/krus210/archspec/actions/workflows/ci.yml/badge.svg)](https://github.com/krus210/archspec/actions/workflows/ci.yml)
+[![Benchmarks](https://github.com/krus210/archspec/actions/workflows/benchmarks.yml/badge.svg)](https://github.com/krus210/archspec/actions/workflows/benchmarks.yml)
 [![Agent skills](https://img.shields.io/badge/Agent%20skills-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20opencode%20%C2%B7%20npx%20skills-blue)](https://www.anthropic.com/claude-code)
 
 ## What it does
@@ -23,7 +24,7 @@ deterministically from it, and validates code changes against it on two layers:
         ┌────────────────────────┼────────────────────────┐
         ▼                        ▼                        ▼
   /archspec:sync          pre-commit hook         /archspec:validate
-  (Mermaid + ARCH.md)     (DET-001..015)          (AI-001..010)
+  (Mermaid + ARCH.md)     (DET-001..016)          (AI-001..010)
 ```
 
 ## Why
@@ -250,8 +251,8 @@ LF line endings, UTF-8 no BOM, fixed trailing newline. The benchmark suite enfor
 ./benchmarks/run.sh
 ```
 
-Three suites: determinism, schema, violations (F1 ≥ 0.95 threshold). Behavioral evaluation
-requiring `ANTHROPIC_API_KEY` is deferred to a later milestone.
+Three suites: determinism, schema, violations (F1 ≥ 0.95 threshold). They cover the
+deterministic tooling only; the AI rules and skills are not benchmarked here.
 
 ## How it compares
 
